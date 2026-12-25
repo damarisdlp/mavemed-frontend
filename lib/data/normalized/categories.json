@@ -43,10 +43,5 @@
     "id": "cat_body_medical_treatments",
     "slug": "body-medical-treatments",
     "nameKey": "cat.body_medical_treatments.name"
-  },
-  {
-    "id": "cat_podiatry",
-    "slug": "podiatry",
-    "nameKey": "cat.podiatry.name"
   }
 ]
