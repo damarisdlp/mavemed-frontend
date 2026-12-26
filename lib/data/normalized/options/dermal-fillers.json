@@ -135,7 +135,7 @@
     "id": "opt_hyaluronidase_vial",
     "serviceId": "svc_hyaluronidase",
     "nameKey": "opt.hyaluronidase.vial",
-    "price": { "amount": 60, "currency": "USD" },
+    "price": { "amount": 65, "currency": "USD" },
     "isOptionPromoActive": false,
     "promoPrice": null,
     "priceTextKey": "",
